@@ -17,6 +17,7 @@ import com.example.ecsample.form.LoginForm;
 import com.example.ecsample.mapper.UserMapper;
 
 @Controller
+//Authentication これを見たらログインを考える
 public class AuthController {
 
 	private final UserMapper userMapper;
